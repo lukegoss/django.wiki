@@ -3,7 +3,7 @@
 
 BitBucket & Git
 Django builder - Generates code - admin...etc
-mmcardle.github.io/django_builder/#!models
+https://mmcardle.github.io/django_builder/#!models
 
 SST - Broker Insurance System
 * login plugin  https://github.com/bread-and-pepper/django-userena
