@@ -1,14 +1,19 @@
 On Mac: https://medium.com/riow/how-to-setup-a-django-development-environment-on-mac-968d129bc661
-
 On Linux: https://medium.freecodecamp.org/improve-your-django-project-with-these-best-practices-47fd60a7bff3
 
 BitBucket & Git
 Django builder - Generates code - admin...etc
 mmcardle.github.io/django_builder/#!models
 
-SST - Django 1.11
-login plugin
-admin plugin
+SST 
+login plugin  https://github.com/bread-and-pepper/django-userena
+admin plugin  https://github.com/GiriB/django-gentelella
+
+django version 1.11.11
+python 3.5.2
+crispy-forms 1.7.2
+pip 9.0.2
+
 
 
 
