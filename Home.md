@@ -5,11 +5,11 @@ BitBucket & Git
 Django builder - Generates code - admin...etc
 mmcardle.github.io/django_builder/#!models
 
-SST 
+SST - Broker Insurance System
 login plugin  https://github.com/bread-and-pepper/django-userena
 admin plugin  https://github.com/GiriB/django-gentelella
 
-django version 1.11.11
+Django version 1.11.11
 python 3.5.2
 crispy-forms 1.7.2
 pip 9.0.2
