@@ -17,6 +17,8 @@ SST - Broker Insurance System
 https://draw.io
 trello
 
+https://developer.mozilla.org/en-US/docs/Learn/Server-side/Django/development_environment
+
 
 
 
