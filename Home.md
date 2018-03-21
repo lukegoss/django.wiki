@@ -1,5 +1,5 @@
-On Mac: https://medium.com/riow/how-to-setup-a-django-development-environment-on-mac-968d129bc661
-On Linux: https://medium.freecodecamp.org/improve-your-django-project-with-these-best-practices-47fd60a7bff3
+1. On Mac: https://medium.com/riow/how-to-setup-a-django-development-environment-on-mac-968d129bc661
+2. On Linux: https://medium.freecodecamp.org/improve-your-django-project-with-these-best-practices-47fd60a7bff3
 
 BitBucket & Git
 Django builder - Generates code - admin...etc
