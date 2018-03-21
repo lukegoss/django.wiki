@@ -14,7 +14,7 @@ python 3.5.2
 crispy-forms 1.7.2
 pip 9.0.2
 
-draw.io
+https://draw.io
 
 
 
