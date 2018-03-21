@@ -6,8 +6,8 @@ Django builder - Generates code - admin...etc
 mmcardle.github.io/django_builder/#!models
 
 SST - Broker Insurance System
-login plugin  https://github.com/bread-and-pepper/django-userena
-admin plugin  https://github.com/GiriB/django-gentelella
+* login plugin  https://github.com/bread-and-pepper/django-userena
+* admin plugin  https://github.com/GiriB/django-gentelella
 
 Django version 1.11.11
 python 3.5.2
