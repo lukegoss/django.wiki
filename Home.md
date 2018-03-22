@@ -20,7 +20,7 @@ trello
 https://developer.mozilla.org/en-US/docs/Learn/Server-side/Django/development_environment
 http://exponential.io/blog/2015/02/10/install-virtualenv-and-virtualenvwrapper-on-mac-os-x/
 
-
+VENV COMMANDS - [https://virtualenv.pypa.io/en/stable/userguide/](https://virtualenv.pypa.io/en/stable/userguide/)
 
 
 
