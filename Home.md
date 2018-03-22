@@ -22,6 +22,6 @@ http://exponential.io/blog/2015/02/10/install-virtualenv-and-virtualenvwrapper-o
 
 VENV COMMANDS - [https://virtualenv.pypa.io/en/stable/userguide/](https://virtualenv.pypa.io/en/stable/userguide/)
 
-
+pycharm, mysqlworkbench, database was downloaded
 
 
