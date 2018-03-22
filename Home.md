@@ -23,5 +23,4 @@ http://exponential.io/blog/2015/02/10/install-virtualenv-and-virtualenvwrapper-o
 VENV COMMANDS - [https://virtualenv.pypa.io/en/stable/userguide/](https://virtualenv.pypa.io/en/stable/userguide/)
 
 pycharm, mysqlworkbench, database was downloaded
-
-
+[https://simpleisbetterthancomplex.com/tutorial/2016/06/27/how-to-use-djangos-built-in-login-system.html](https://simpleisbetterthancomplex.com/tutorial/2016/06/27/how-to-use-djangos-built-in-login-system.html)
