@@ -24,3 +24,10 @@ VENV COMMANDS - [https://virtualenv.pypa.io/en/stable/userguide/](https://virtua
 
 pycharm, mysqlworkbench, database was downloaded
 [https://simpleisbetterthancomplex.com/tutorial/2016/06/27/how-to-use-djangos-built-in-login-system.html](https://simpleisbetterthancomplex.com/tutorial/2016/06/27/how-to-use-djangos-built-in-login-system.html)
+
+SET PYTHON3 venv
+virtualenv -p /usr/bin/python3 ENV
+ls -l /usr/local/bin/python
+
+
+
