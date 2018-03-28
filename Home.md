@@ -29,5 +29,5 @@ SET PYTHON3 venv
 virtualenv -p /usr/bin/python3 ENV
 ls -l /usr/local/bin/python
 
-
+python manage.py createsuperuser
 
