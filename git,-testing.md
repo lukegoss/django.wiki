@@ -9,3 +9,5 @@ rm -rf .git
 [gitflow](https://guides.github.com/introduction/flow/)
 
 [BDD](https://semaphoreci.com/community/tutorials/applying-bdd-to-ruby-on-rails-web-applications)
+
+[BDD tool](http://lettuce.it/)
