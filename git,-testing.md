@@ -7,3 +7,5 @@ rm -rf .git
 [flow](https://guides.github.com/introduction/flow/)
 
 [gitflow](https://guides.github.com/introduction/flow/)
+
+[BDD](https://semaphoreci.com/community/tutorials/applying-bdd-to-ruby-on-rails-web-applications)
