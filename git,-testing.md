@@ -11,3 +11,5 @@ rm -rf .git
 [BDD](https://semaphoreci.com/community/tutorials/applying-bdd-to-ruby-on-rails-web-applications)
 
 [BDD tool](http://lettuce.it/)
+
+[Userena Unit Tests](https://github.com/bread-and-pepper/django-userena/blob/master/userena/tests/tests_views.py)
