@@ -13,3 +13,5 @@ rm -rf .git
 [BDD tool](http://lettuce.it/)
 
 [Userena Unit Tests](https://github.com/bread-and-pepper/django-userena/blob/master/userena/tests/tests_views.py)
+
+echo $PATH
